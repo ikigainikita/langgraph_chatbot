@@ -1,3 +1,4 @@
+# this is the frontend of my chatbot
 import streamlit as st 
 from langchain_core.messages import HumanMessage
 from dbchatbot_backend import chatbot,retrieve_all_threads
